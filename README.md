@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hello, I'm aimarcxo 👋
 
-<!--
-**aimarcxo/aimarcxo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer interested in simple tools and pragmatic development. Based in Singapore.
 
-Here are some ideas to get you started:
+<details>
+<summary><b>What I do</b></summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Currently reading whatever the docs link to
+- 🛠️ Tinkering with side projects on weekends
+- 🚀 Interested in serverless
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aimarcxo&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=highcontrast" alt="aimarcxo GitHub stats" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=aimarcxo&hide_border=true&theme=highcontrast" alt="Commit streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Express-fb923c?style=for-the-badge&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Node.js-fb923c?style=for-the-badge&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/TypeScript-fb923c?style=for-the-badge&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-fb923c?style=for-the-badge&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/SQLite-fb923c?style=for-the-badge&logoColor=white" alt="SQLite" />
+</p>
+
+</details>
+
+<sub>Based in Singapore. Always happy to talk shop.</sub>
